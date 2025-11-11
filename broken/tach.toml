@@ -1,0 +1,7 @@
+[[modules]]
+path = "broken"
+depends_on = ["broken._lib"]
+
+[[modules]]
+path = "broken._lib"
+depends_on = []

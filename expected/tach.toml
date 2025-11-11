@@ -1,0 +1,7 @@
+[[modules]]
+path = "expected"
+depends_on = ["expected._lib"]
+
+[[modules]]
+path = "expected._lib"
+depends_on = []
